@@ -35,7 +35,7 @@ var DEFAULT_SETTINGS = {
   showSidebarButton: true,
   defaultTemplatePath: "",
   publishFolder: "",
-  wpCategories: "Blog\nNews\nProjects\nTo Do List\nUncategorized\nWrite Ups",
+  wpCategories: "",
   autoCreateCategories: true,
   wpCategoriesLastRefreshedAt: 0,
   wpCategoriesLastSource: "manual",
